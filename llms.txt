@@ -39,6 +39,7 @@ The usual next step is to book a 15 minute discovery call or configure an engine
 
 ## Field notes
 
+- [Check the website before you enrich the lead](https://www.traction.it.com/blog/check-website-before-enrichment): Three things to find on a company's site, what to throw out, and how to sort leads before paying for data.
 - [Filter your leads before you enrich them](https://www.traction.it.com/blog/filter-leads-before-enrichment): Put the fit filter in the first three moves of the pipeline, before enrichment credits are spent.
 - [Outbound gets better with a filter on](https://www.traction.it.com/blog/outbound-list-filter): Five steps to cut an outbound list to accounts that look like the last five customers who paid.
 - [The boring middle of the pipeline is where retention lives](https://www.traction.it.com/blog/retention-email-loop): A booking confirm, a day before nudge and a same day summary, run as an automation.
